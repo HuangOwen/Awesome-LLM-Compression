@@ -1873,11 +1873,13 @@ Papers in each category are grouped by year in collapsible blocks, newest first 
 </details>
 
 <details>
-<summary><b>2025</b> &nbsp;·&nbsp; 20 papers</summary>
+<summary><b>2025</b> &nbsp;·&nbsp; 21 papers</summary>
 
 - ICPC: In-context Prompt Compression with Faster Inference <br> Arxiv 2025 [[Paper]](https://arxiv.org/abs/2501.01625)
 
 - Efficient Prompt Compression with Evaluator Heads for Long-Context Transformer Inference <br> Arxiv 2025 [[Paper]](https://arxiv.org/abs/2501.12959)
+
+- Knowing When to Stop: Efficient Context Processing via Latent Sufficiency Signals <br> NeurIPS 2025 [[Paper]](https://arxiv.org/abs/2502.01025) [[Code]](https://github.com/ruoyuxie/when-to-stop) [![Stars](https://img.shields.io/github/stars/ruoyuxie/when-to-stop?style=social)](https://github.com/ruoyuxie/when-to-stop)
 
 - LCIRC: A Recurrent Compression Approach for Efficient Long-form Context and Query Dependent Modeling in LLMs <br> NAACL 2025 [[Paper]](https://arxiv.org/abs/2502.06139)
 
