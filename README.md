@@ -2800,6 +2800,8 @@ Papers in each category are grouped by year in collapsible blocks, newest first 
 
 - LLM VRAM Calculator: Estimate inference memory (weights, KV cache, overhead) of any Hugging Face model at a given quantization (GGUF, FP8, MXFP4, BF16) and context length, reading config.json and safetensors metadata; handles MoE, MLA, sliding-window and linear-attention layers [[Code]](https://github.com/159753a52/llm-vram-calculator) [[Web]](https://modelvram.com/llm-vram-calculator/) [![Stars](https://img.shields.io/github/stars/159753a52/llm-vram-calculator?style=social)](https://github.com/159753a52/llm-vram-calculator)
 
+- RunOnWhat: Estimate VRAM and unified-memory requirements for local LLM inference across quantizations and context lengths, and generate reproducible Ollama setup commands. [[Web]](https://runonwhat.com/)
+
 - qgemv-roofline: Twelve CUDA kernels plus a Triton implementation of the batch-1 decode GEMV over ggml q8_0/q4_0 weights at 7B-model shapes, checked against a double-precision reference and measured on five NVIDIA GPUs against a self-measured bandwidth roof, showing where 4-bit weights beat 8-bit and where they do not [[Code]](https://github.com/manunicholasjacob/qgemv-roofline) [![Stars](https://img.shields.io/github/stars/manunicholasjacob/qgemv-roofline?style=social)](https://github.com/manunicholasjacob/qgemv-roofline)
 
 ### Other Tools
