@@ -561,7 +561,7 @@ Papers in each category are grouped by year in collapsible blocks, newest first 
 </details>
 
 <details>
-<summary><b>2024</b> &nbsp;·&nbsp; 162 papers</summary>
+<summary><b>2024</b> &nbsp;·&nbsp; 163 papers</summary>
 
 - FlightLLM: Efficient Large Language Model Inference with a Complete Mapping Flow on FPGA <br> FPGA 2024 [[Paper]](https://arxiv.org/abs/2401.03868)
 
@@ -862,6 +862,8 @@ Papers in each category are grouped by year in collapsible blocks, newest first 
 - Low-Bit Quantization Favors Undertrained LLMs: Scaling Laws for Quantized LLMs with 100T Training Tokens <br> Arxiv 2024 [[Paper]](https://arxiv.org/abs/2411.17691) [[Models]](https://huggingface.co/Xu-Ouyang)
 
 - DFRot: Achieving Outlier-Free and Massive Activation-Free for Rotated LLMs with Refined Rotation <br> COLM 2025 [[Paper]](https://arxiv.org/abs/2412.00648) [[Code]](https://github.com/JingyangXiang/DFRot) [![Stars](https://img.shields.io/github/stars/JingyangXiang/DFRot?style=social)](https://github.com/JingyangXiang/DFRot)
+
+- When Compression Meets Model Compression: Memory-Efficient Double Compression for Large Language Models <br> EMNLP Findings 2024 [[Paper]](https://arxiv.org/abs/2502.15443)
 
 - RILQ: Rank-Insensitive LoRA-based Quantization Error Compensation for Boosting 2-bit Large Language Model Accuracy <br> AAAI 2025 [[Paper]](https://arxiv.org/abs/2412.01129)
 
