@@ -2824,6 +2824,7 @@ This is an active repository and your contributions are always welcome! Before y
 - Papers in each category are grouped into collapsible blocks by year, newest year first. Add the paper to the block for its arXiv release year, and keep chronological order (publication/arxiv release time) within that block. Remember to update the paper count in the `<summary>` line.
 - The link to [Paper] should be the arxiv page, not the pdf page if this is a paper posted on arxiv.
 - If the paper is accpeted, please use the correct publication venue instead of arxiv
+- Tools must be open source, with a public code repository linked as [Code]. Web-only tools (e.g., online VRAM calculators), closed-source or paid products, and entries that mainly promote a commercial service will not be accepted.
 
 Thanks again for all the awesome contributors to this list!
 
