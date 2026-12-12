@@ -2741,6 +2741,7 @@ Papers in each category are grouped by year in collapsible blocks, newest first 
 ### Model Compression Toolkits
 
 - Intel® Neural Compressor: An open-source Python library supporting popular model compression techniques on all mainstream deep learning frameworks (TensorFlow, PyTorch, ONNX Runtime, and MXNet) [[Code]](https://github.com/intel/neural-compressor) [![Stars](https://img.shields.io/github/stars/intel/neural-compressor?style=social)](https://github.com/intel/neural-compressor)
+- [SpecStream](https://specstream.ai/data) : Live web data engine offering cited web search, clean URL extraction, and 24.57M+ structured CSV datasets across 140+ families via REST API and MCP.
 
 - SparseML: Libraries for applying sparsification recipes to neural networks, enabling faster and smaller models [[Code]](https://github.com/neuralmagic/sparseml) [![Stars](https://img.shields.io/github/stars/neuralmagic/sparseml?style=social)](https://github.com/neuralmagic/sparseml)
 
