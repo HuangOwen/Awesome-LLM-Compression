@@ -143,7 +143,7 @@ Papers in each category are grouped by year in collapsible blocks, newest first 
 ### Quantization
 
 <details open>
-<summary><b>2026</b> &nbsp;·&nbsp; 86 papers</summary>
+<summary><b>2026</b> &nbsp;·&nbsp; 87 papers</summary>
 
 - Can Large Language Models Still Explain Themselves? Investigating the Impact of Quantization on Self-Explanations <br> EMNLP Findings 2026 [[Paper]](https://arxiv.org/abs/2601.00282)
 
@@ -316,6 +316,8 @@ Papers in each category are grouped by year in collapsible blocks, newest first 
 - Extreme Compression of Per-Layer Embeddings via Cross-Layer Latent Vector Quantization <br> Arxiv 2026 [[Paper]](https://arxiv.org/abs/2610.31309) [[Code]](https://github.com/VILA-Lab/optic) [![Stars](https://img.shields.io/github/stars/VILA-Lab/optic?style=social)](https://github.com/VILA-Lab/optic)
 
 - Low-Bit N-Gram Embeddings for Language Models <br> Arxiv 2026 [[Paper]](https://arxiv.org/abs/2610.31646) [[Code]](https://github.com/dualverse-ai/lowbit-ngram) [![Stars](https://img.shields.io/github/stars/dualverse-ai/lowbit-ngram?style=social)](https://github.com/dualverse-ai/lowbit-ngram)
+
+- ECM: Enhancing Compressibility of Quantized Vision Encoder and LLM for Large Vision-Language Models <br> ICASSP 2026 [[Paper]](https://doi.org/10.1109/icassp55912.2026.11460785)
 
 </details>
 
@@ -2777,6 +2779,8 @@ Papers in each category are grouped by year in collapsible blocks, newest first 
 - LLMSlim: Query-aware context compression for RAG and agents with no LLM call. It keeps the units (chunks, chat turns, log lines) that answer the query under a hard token budget, in their original order, scored lexically or with an optional 22M cross-encoder; also ships an MCP server for long-term agent memory [[Code]](https://github.com/Thanatos9404/llmslim) [[PyPI]](https://pypi.org/project/llmslim/) [![Stars](https://img.shields.io/github/stars/Thanatos9404/llmslim?style=social)](https://github.com/Thanatos9404/llmslim)
 
 - Forgetless: Rust library that fits large inputs (text, code, PDFs, images) into an LLM token budget by chunking, deduplicating and scoring content with local embeddings and an optional local model, then keeping the highest-priority chunks [[Code]](https://github.com/pzzaworks/forgetless) [[crates.io]](https://crates.io/crates/forgetless) [![Stars](https://img.shields.io/github/stars/pzzaworks/forgetless?style=social)](https://github.com/pzzaworks/forgetless)
+
+- KVBytePack: Zero-dependency Python SDK, CLI, local dev proxy, and GitHub Action that pinpoints the exact byte offset where LLM prompt prefixes diverge and deterministically fixes prompt-cache breaks (moving timestamps, volatile IDs, unstable tool ordering, missing Anthropic `cache_control` markers) [[Code]](https://github.com/mynotwo/kvbytepack) [![Stars](https://img.shields.io/github/stars/mynotwo/kvbytepack?style=social)](https://github.com/mynotwo/kvbytepack)
 
 ### Training and Fine-Tuning
 
