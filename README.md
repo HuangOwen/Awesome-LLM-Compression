@@ -2020,7 +2020,7 @@ Papers in each category are grouped by year in collapsible blocks, newest first 
 ### KV Cache Compression
 
 <details open>
-<summary><b>2026</b> &nbsp;·&nbsp; 51 papers</summary>
+<summary><b>2026</b> &nbsp;·&nbsp; 52 papers</summary>
 
 - Joint Encoding of KV-Cache Blocks for Scalable LLM Serving <br> Arxiv 2026 [[Paper]](https://arxiv.org/abs/2601.03067) [[Code]](https://github.com/sef1/kv_fast_fusion) [![Stars](https://img.shields.io/github/stars/sef1/kv_fast_fusion?style=social)](https://github.com/sef1/kv_fast_fusion)
 
@@ -2033,6 +2033,8 @@ Papers in each category are grouped by year in collapsible blocks, newest first 
 - ForesightKV: Optimizing KV Cache Eviction for Reasoning Models by Learning Long-Term Contribution <br> ICML 2026 [[Paper]](https://arxiv.org/abs/2602.03203)
 
 - ParisKV: Fast and Drift-Robust KV-Cache Retrieval for Long-Context LLMs <br> ICML 2026 [[Paper]](https://arxiv.org/abs/2602.07721) [[Code]](https://github.com/amy-77/ParisKV) [![Stars](https://img.shields.io/github/stars/amy-77/ParisKV?style=social)](https://github.com/amy-77/ParisKV)
+
+- ResidualKV: Residual-Based KV Cache Compression for Efficient Long-Context Inference <br> Arxiv 2026 [[Paper]](https://arxiv.org/abs/2602.08005) [[Code]](https://github.com/CURRENTF/DeltaKV) [![Stars](https://img.shields.io/github/stars/CURRENTF/DeltaKV?style=social)](https://github.com/CURRENTF/DeltaKV)
 
 - Learning to Evict from Key-Value Cache <br> ICML 2026 [[Paper]](https://arxiv.org/abs/2602.10238) [[Code]](https://github.com/apple/ml-learning-to-evict) [![Stars](https://img.shields.io/github/stars/apple/ml-learning-to-evict?style=social)](https://github.com/apple/ml-learning-to-evict)
 
