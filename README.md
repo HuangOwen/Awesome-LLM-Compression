@@ -2780,6 +2780,8 @@ Papers in each category are grouped by year in collapsible blocks, newest first 
 
 - Forgetless: Rust library that fits large inputs (text, code, PDFs, images) into an LLM token budget by chunking, deduplicating and scoring content with local embeddings and an optional local model, then keeping the highest-priority chunks [[Code]](https://github.com/pzzaworks/forgetless) [[crates.io]](https://crates.io/crates/forgetless) [![Stars](https://img.shields.io/github/stars/pzzaworks/forgetless?style=social)](https://github.com/pzzaworks/forgetless)
 
+- Claude Limit Saver: Zero-dependency Rust CLI that compresses prompts and context locally (log dedupe, JSON compaction, chat summarization) with token estimates and budget tracking, so Claude usage limits last longer; no network or API key. [[Code]](https://github.com/aaqilmohamedkt/claude-limit-saver) [[crates.io]](https://crates.io/crates/claude-limit-saver) [![Stars](https://img.shields.io/github/stars/aaqilmohamedkt/claude-limit-saver?style=social)](https://github.com/aaqilmohamedkt/claude-limit-saver)
+
 ### Training and Fine-Tuning
 
 - Unsloth: Faster and more memory-efficient LLM fine-tuning with 4-bit quantization and custom kernels [[Code]](https://github.com/unslothai/unsloth) [![Stars](https://img.shields.io/github/stars/unslothai/unsloth?style=social)](https://github.com/unslothai/unsloth)
