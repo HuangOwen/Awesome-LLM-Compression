@@ -2020,7 +2020,7 @@ Papers in each category are grouped by year in collapsible blocks, newest first 
 ### KV Cache Compression
 
 <details open>
-<summary><b>2026</b> &nbsp;·&nbsp; 52 papers</summary>
+<summary><b>2026</b> &nbsp;·&nbsp; 53 papers</summary>
 
 - Joint Encoding of KV-Cache Blocks for Scalable LLM Serving <br> Arxiv 2026 [[Paper]](https://arxiv.org/abs/2601.03067) [[Code]](https://github.com/sef1/kv_fast_fusion) [![Stars](https://img.shields.io/github/stars/sef1/kv_fast_fusion?style=social)](https://github.com/sef1/kv_fast_fusion)
 
@@ -2125,6 +2125,8 @@ Papers in each category are grouped by year in collapsible blocks, newest first 
 - DropKV: Decoupling Residual-Output Perturbation for Near-Optimal KV-Cache Eviction <br> NeurIPS 2026 [[Paper]](https://arxiv.org/abs/2610.22130)
 
 - MOSAIC: Multi-Objective Search for Allocating Inference Cache Across LLM Decoder Layers <br> Arxiv 2026 [[Paper]](https://arxiv.org/abs/2610.25431)
+
+- StrideKV: Accelerating Batched Long-Context Decoding via Periodic Reuse of Retrieved KV Cache <br> Arxiv 2026 [[Paper]](https://arxiv.org/abs/2612.35527) [[Code]](https://github.com/iPPLab/StrideKV) [![Stars](https://img.shields.io/github/stars/iPPLab/StrideKV?style=social)](https://github.com/iPPLab/StrideKV)
 
 </details>
 
