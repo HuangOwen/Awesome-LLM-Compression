@@ -1066,7 +1066,7 @@ Papers in each category are grouped by year in collapsible blocks, newest first 
 ### Pruning and Sparsity
 
 <details open>
-<summary><b>2026</b> &nbsp;·&nbsp; 54 papers</summary>
+<summary><b>2026</b> &nbsp;·&nbsp; 55 papers</summary>
 
 - Adaptive Layer Selection for Layer-Wise Token Pruning in LLM Inference <br> ACL Findings 2026 [[Paper]](https://arxiv.org/abs/2601.07667) [[Code]](https://github.com/TANIGUCHIREI/ASL) [![Stars](https://img.shields.io/github/stars/TANIGUCHIREI/ASL?style=social)](https://github.com/TANIGUCHIREI/ASL)
 
@@ -1175,6 +1175,8 @@ Papers in each category are grouped by year in collapsible blocks, newest first 
 - Fine-Grained Units, Flat Decisions: Hierarchical Micro-Expert Pruning for Mixture-of-Experts Models <br> Arxiv 2026 [[Paper]](https://arxiv.org/abs/2610.25717) [[Code]](https://github.com/xzktx003/UC_RAMP) [![Stars](https://img.shields.io/github/stars/xzktx003/UC_RAMP?style=social)](https://github.com/xzktx003/UC_RAMP)
 
 - TokenGate: Adapting LLMs for Fast and Memory-Efficient Prefill with Learned Token Pruning <br> Arxiv 2026 [[Paper]](https://arxiv.org/abs/2610.26754) [[Code]](https://github.com/token-gate-llms/TokenGate) [![Stars](https://img.shields.io/github/stars/token-gate-llms/TokenGate?style=social)](https://github.com/token-gate-llms/TokenGate)
+
+- Weight-Space Model Pruning <br> Arxiv 2026 [[Paper]](https://arxiv.org/abs/2612.32566) [[Code]](https://huggingface.co/shreyas-fadnavis/weight-space-model-pruning)
 
 </details>
 
