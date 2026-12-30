@@ -2739,6 +2739,7 @@ Papers in each category are grouped by year in collapsible blocks, newest first 
 - GreenBit LLaMA: Advanced Ultra-Low Bitrate Compression Techniques for the LLaMA Family of LLMs [[Code]](https://github.com/GreenBitAI/low_bit_llama) [![Stars](https://img.shields.io/github/stars/GreenBitAI/low_bit_llama?style=social)](https://github.com/GreenBitAI/low_bit_llama)
 
 - IntLLaMA: A fast and light quantization solution for LLaMA [[Code]](https://github.com/megvii-research/IntLLaMA) [![Stars](https://img.shields.io/github/stars/megvii-research/IntLLaMA?style=social)](https://github.com/megvii-research/IntLLaMA)
+- w4a16-triton: Python/Triton INT4 weight-only LLM decode kernels with fused AWQ scaling and CUDA Graph decoding [[Code]](https://github.com/SCDO-MEL/triton-w4a16-decode) [![Stars](https://img.shields.io/github/stars/SCDO-MEL/triton-w4a16-decode?style=social)](https://github.com/SCDO-MEL/triton-w4a16-decode)
 
 ### Model Compression Toolkits
 
