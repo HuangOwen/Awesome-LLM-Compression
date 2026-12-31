@@ -2740,6 +2740,8 @@ Papers in each category are grouped by year in collapsible blocks, newest first 
 
 - IntLLaMA: A fast and light quantization solution for LLaMA [[Code]](https://github.com/megvii-research/IntLLaMA) [![Stars](https://img.shields.io/github/stars/megvii-research/IntLLaMA?style=social)](https://github.com/megvii-research/IntLLaMA)
 
+- pascal-mt-sm61: Native CUDA `sm_61` W8A8 SmoothQuant DP4A IGEMM and fused INT8 DeltaNet state-quantization kernels for Pascal GPUs (7,313 tok/s on Hy-MT3-1.8B and 7,097 tok/s on Index-Translate-2B with zero register spill) [[Code]](https://github.com/omnidocai/pascal-mt-sm61) [![Stars](https://img.shields.io/github/stars/omnidocai/pascal-mt-sm61?style=social)](https://github.com/omnidocai/pascal-mt-sm61)
+
 ### Model Compression Toolkits
 
 - Intel® Neural Compressor: An open-source Python library supporting popular model compression techniques on all mainstream deep learning frameworks (TensorFlow, PyTorch, ONNX Runtime, and MXNet) [[Code]](https://github.com/intel/neural-compressor) [![Stars](https://img.shields.io/github/stars/intel/neural-compressor?style=social)](https://github.com/intel/neural-compressor)
